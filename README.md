@@ -39,7 +39,4 @@
 ![Postman](https://img.shields.io/badge/Postman-181717?style=flat&logo=postman&logoColor=FF6C37)
 ![Vercel](https://img.shields.io/badge/Vercel-181717?style=flat&logo=vercel&logoColor=FFFFFF)
 
-### connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/mayurigade/)
-[![Gmail](https://img.shields.io/badge/Gmail-181717?style=flat&logo=gmail&logoColor=EA4335)](mailto:mayurigade569@gmail.com)
+*Bye bye!* 
